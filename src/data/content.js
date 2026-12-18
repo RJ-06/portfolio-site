@@ -128,7 +128,7 @@ export const itchGames = [
     ],
     role: "Game Director, Programming",
     description:
-      "Made by ACM Studios: Studio Black Belts, Releasing on Steam in 2027. U.F.Zoo is a roguelike zoo tycoon game, where you build islands full of animal exhibits. Each one synergizes with others around it, to score more and more points akin to Balatro! I'm serving as the game director for this project, and work cross functionally to make many core game design decisions. I also do significant programming work on the project, including on the events system, save systems, and designing code architecture."
+      "Made by ACM Studios: Studio Black Belts, Releasing on Steam in 2027 with over 40,000 views across social media. U.F.Zoo is a roguelike zoo tycoon game, where you build islands full of animal exhibits. Each one synergizes with others around it, to score more and more points akin to Balatro! I'm serving as the game director for this project, and work cross functionally to make many core game design decisions. I also do significant programming work on the project, including on the events system, save systems, and designing code architecture."
   },
   {
     title: "To the Ends of the Earth",
