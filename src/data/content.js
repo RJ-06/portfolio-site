@@ -52,7 +52,15 @@ export const softwareProjects = [
     tags: ["Unity", "Unreal Engine", "VR", "C#"],
     repo: "private repository",
     description:
-      " Unity and Unreal Engine based VR simulations used for clinical studies on freezingof gait in Parkinson’s disease patients, controlled testing and data collection."
+      " Unity and Unreal Engine based VR simulations used for clinical studies on freezingof gait in Parkinson’s disease patients, controlled testing and data collection. I've worked on building simulations, implementing connectivity with lab equipment, creating Unity editor tooling, debugging and developing complex npc AI systems in Unreal, and more."
+  },
+  {
+    title: "Agentic Memory Security Harness",
+    tags: ["Python", "LLMs", "A-Mem", "Prompt Injection", "Security"],
+    repo: getAssetUrl("assets/Final_Project_Report.pdf"),
+    repoLabel: "View project report",
+    description:
+      "Built an instrumented A-Mem-style harness to test prompt-injection attacks against agentic memory systems. I designed the Invariant #2 defense, which protects against denial-of-wallet attacks from recursive memory updates through atomic writes, bounded LLM call limits, and cycle detection. The defense kept memory unchanged during attacks, stopped recursive calls, and reduced memory-write attempts in attacks by 75%.",
   },
   {
     title: "Amblr — CS35L",
@@ -66,6 +74,24 @@ export const softwareProjects = [
     ],
     description:
       "UCLA CS35L group project. Amblr is a mobile tour-guide app that pairs Gemini with the Google Maps API: search a destination, generate a walking route, and hear descriptions of places along the way. Explore mode talks about nearby spots from your current location, and lets you plan a trip around nearby areas. Our account system allows users to view their favorite locations and routes, and keep them saved to look at later.",
+  },
+  {
+    title: "A Walk in the Park",
+    tags: ["JavaScript", "Three.js", "WebGL", "GLSL", "Procedural Generation"],
+    repo: "https://a-walk-in-the-park.vercel.app/",
+    repoLabel: "Play game",
+    extraLinks: [
+      {
+        label: "Project presentation",
+        href: "https://docs.google.com/presentation/d/1wRTQPLbyuOdlktdeW1nsWXvrOXCVfRCM-kZYg9DHsss/edit?usp=sharing",
+      },
+      {
+        label: "Technical video",
+        href: "https://www.youtube.com/watch?v=vIulVSS5VLg",
+      },
+    ],
+    description:
+      "A cozy Three.js photography game built for CS174A: Computer Graphics. Take pictures of a series of objects and animals to complete tasks, frame the perfect shot, apply full-screen filters, and explore a procedurally generated park with varied terrain, shadows, collisions, and a water shader.",
   },
   {
     title: "Verilog Breakout",
@@ -84,10 +110,12 @@ export const softwareProjects = [
 
 export const itchGames = [
   {
-    title: "Cloudy Critters",
+    title: "U.F.Zoo",
     embedId: "",
-    image: getAssetUrl("assets/Cloudy_Critters_Logo_Pink.png"),
+    image: getAssetUrl("assets/UFZoo_Insta_PFP.png"),
+    imageClassName: "ufzoo-logo",
     url: "",
+    tags: ["Unity"],
     extraLinks: [
       {
         label: "Instagram",
@@ -100,9 +128,8 @@ export const itchGames = [
     ],
     role: "Game Director, Programming",
     description:
-      "Made by ACM Studios: Studio Black Belts, Releasing on Steam in early 2027. Cloudy Critters is a roguelike deckbuilder zoobuilder, where you build a zoo filled with different animal exhibits that synergize together to score points. Build an incredible zoo in this balatro inspired citybuilder! As game director, I've worked on significant programming and animal ability design for this game, as well as designing the general game direction.",
+      "Made by ACM Studios: Studio Black Belts, Releasing on Steam in 2027. U.F.Zoo is a roguelike zoo tycoon game, where you build islands full of animal exhibits. Each one synergizes with others around it, to score more and more points akin to Balatro! I'm serving as the game director for this project, and work cross functionally to make many core game design decisions. I also do significant programming work on the project, including on the events system, save systems, and designing code architecture."
   },
-
   {
     title: "To the Ends of the Earth",
     embedId: "4474699",

@@ -350,6 +350,15 @@ h3 {
   background: transparent;
 }
 
+.embed-wrap.image-wrap.ufzoo-logo {
+  min-height: 320px;
+}
+
+.embed-wrap.image-wrap.ufzoo-logo img {
+  width: min(100%, 320px);
+  max-height: 320px;
+}
+
 .embed-wrap iframe {
   display: block;
   width: 100%;
@@ -408,6 +417,14 @@ h3 {
 
 .resume-page h1 {
   margin-bottom: 1.4rem;
+}
+
+.resume-section {
+  margin-top: 2rem;
+}
+
+.resume-section h2 {
+  margin-bottom: 0.75rem;
 }
 
 .resume-frame {

@@ -25,7 +25,7 @@ export default function Software() {
             </div>
             <div className="links">
               <a href={project.repo} target="_blank" rel="noreferrer">
-                GitHub
+                {project.repoLabel ?? "GitHub"}
               </a>
               {(project.extraLinks ?? []).map((link) => (
                 <a key={link.href} href={link.href} target="_blank" rel="noreferrer">

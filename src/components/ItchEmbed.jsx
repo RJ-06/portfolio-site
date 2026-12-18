@@ -1,7 +1,7 @@
-export default function ItchEmbed({ id, image, title, url }) {
+export default function ItchEmbed({ id, image, imageClassName = "", title, url }) {
   if (!id && image) {
     return (
-      <div className="embed-wrap image-wrap">
+      <div className={`embed-wrap image-wrap ${imageClassName}`}>
         <img src={image} alt={`${title} logo`} />
       </div>
     );

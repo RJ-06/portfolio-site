@@ -19,6 +19,7 @@ export default function Games() {
             <ItchEmbed
               id={game.embedId}
               image={game.image}
+              imageClassName={game.imageClassName}
               title={game.title}
               url={game.url}
               extraLinks={game.extraLinks}
